@@ -2,5 +2,6 @@
 
 ## 2026-12-06
 
+- Added a grouped Tech Stack listing in 01 About (virtualization/compute, operating systems, automation & CI, networking, identity & security, business & content), mirrored in the GitHub profile README.
 - Added n8n work: "Workflow automation (n8n)" skill chip (Production) wired to two new project cards — Sylvect Lead Intake (live Cloudflare Worker + n8n + Zoho pipeline) and Content Distributor + Social Publisher (approval-gated publishing workflows).
 - Initial release: terminal-style portfolio one-pager modelled visually on nitaru.github.io — dark terminal window with `$` prompt hero, numbered sections 01–06, clickable colour-coded skills (Production / Lab / Learning) that highlight the projects using them, Projects with verified Ansible lab results, Postmortems, Work with Sylvect, Contact. Content carried over from the reworked GitHub profile README pushed the same day.
