@@ -159,6 +159,7 @@ footer{margin-top:60px;color:var(--faint);font-size:12.5px;text-align:center}
       <button class="skill" data-where="lab" data-name="Compliance automation (CIS / STIG)" data-projects="toolkit">Compliance automation (CIS / STIG)<span class="w">lab</span></button>
       <button class="skill" data-where="lab" data-name="Virtualization (Proxmox)" data-projects="ansible,command-center">Virtualization (Proxmox)<span class="w">lab</span></button>
       <button class="skill" data-where="production" data-name="Technical documentation" data-projects="ansible,command-center,toolkit">Technical documentation<span class="w">production + lab</span></button>
+      <button class="skill" data-where="production" data-name="Workflow automation (n8n)" data-projects="lead-intake,content-pipeline">Workflow automation (n8n)<span class="w">production</span></button>
       <button class="skill" data-where="learning" data-name="Identity & access (Keycloak, joiner-mover-leaver)" data-projects="keycloak">Identity &amp; access (Keycloak)<span class="w">learning</span></button>
     </div>
     <div class="readout" id="readout"><span class="prompt">skill --where-used</span> &nbsp;pick a skill above</div>
@@ -190,6 +191,16 @@ footer{margin-top:60px;color:var(--faint);font-size:12.5px;text-align:center}
         <h3><a href="https://github.com/sylvesterserg/linux-automation-toolkit">Linux Automation Toolkit ↗</a></h3>
         <p>Ansible + OpenSCAP automation for audit-ready compliance reporting on Red Hat systems — CIS/STIG scans with HTML and XML report generation.</p>
         <p class="tags">ansible · openscap · cis · stig</p>
+      </article>
+      <article class="card" data-id="lead-intake">
+        <h3><a href="https://sylvect.biz">Sylvect Lead Intake ↗</a></h3>
+        <p>The pipeline behind sylvect.biz's contact forms. A Cloudflare Worker receives each inquiry; an n8n workflow validates it, redacts secrets, and dedupes it, then creates the Zoho CRM lead, a next-business-day triage task, and a phone ping. A paired error-relay workflow makes sure a failed handoff never dies silently.</p>
+        <p class="tags">n8n · cloudflare-workers · zoho-crm · webhooks</p>
+      </article>
+      <article class="card" data-id="content-pipeline">
+        <h3>Content Distributor + Social Publisher (n8n)</h3>
+        <p>Two approval-gated n8n workflows that run my publishing. The Distributor turns one Substack article into a Threads thread pack plus Instagram, LinkedIn, and short-form variants. The Publisher posts only what I approve, per channel, with platform tokens held in n8n's encrypted credential store — never in the requests.</p>
+        <p class="tags">n8n · automation · api-integration</p>
       </article>
       <article class="card" data-id="sly-command">
         <h3><a href="https://github.com/sylvesterserg/sly-command-center">SLY Command Center ↗</a></h3>
@@ -275,7 +286,7 @@ footer{margin-top:60px;color:var(--faint);font-size:12.5px;text-align:center}
   var readout=document.getElementById('readout');
   var cards={};
   document.querySelectorAll('#projects .card').forEach(function(c){cards[c.getAttribute('data-id')]=c;});
-  var names={ansible:'Ansible Linux Infrastructure Lab','command-center':'Homelab Command Center',toolkit:'Linux Automation Toolkit','sly-command':'SLY Command Center','brand-kit':'Sylvect Brand Kit',keycloak:'Keycloak IAM Lab'};
+  var names={ansible:'Ansible Linux Infrastructure Lab','command-center':'Homelab Command Center',toolkit:'Linux Automation Toolkit','lead-intake':'Sylvect Lead Intake','content-pipeline':'Content Distributor + Social Publisher','sly-command':'SLY Command Center','brand-kit':'Sylvect Brand Kit',keycloak:'Keycloak IAM Lab'};
   document.querySelectorAll('.skill').forEach(function(btn){
     btn.addEventListener('click',function(){
       var was=btn.classList.contains('active');
