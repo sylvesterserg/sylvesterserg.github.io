@@ -3,6 +3,7 @@
 ## 2026-12-21
 
 - Front door moved here from Beacons (Sylvester's decision, Dec 21, 2026): added a "00 Start here" link section directly under the hero — Free Homelab Guide, SlyBuilds Substack subscribe, Benable homelab stack list, Benable book list, Sylvect IT Services, and the $499 Infrastructure Health Assessment — plus a social row (Threads, Instagram, GitHub, Benable). The old Beacons Amazon toolkit gear links were not carried over; the Benable homelab list replaces them.
+- Removed the "05 Work with Sylvect" section at Sylvester's direction (Dec 21, 2026) — the Sylvect pitch now lives only in the Start here link rows; Contact renumbered 06 → 05. Also dropped "My company." from the Sylvect link-row description.
 
 ## 2026-12-06
 
