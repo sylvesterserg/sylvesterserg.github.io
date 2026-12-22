@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-21
+
+- Front door moved here from Beacons (Sylvester's decision, Dec 21, 2026): added a "00 Start here" link section directly under the hero — Free Homelab Guide, SlyBuilds Substack subscribe, Benable homelab stack list, Benable book list, Sylvect IT Services, and the $499 Infrastructure Health Assessment — plus a social row (Threads, Instagram, GitHub, Benable). The old Beacons Amazon toolkit gear links were not carried over; the Benable homelab list replaces them.
+
 ## 2026-12-06
 
 - Tech Stack gained an "Enterprise IT support" line: the tool/skill set from Sylvester's enterprise IT support work (Salesforce Service Cloud, Ivanti Neurons MDM, Duo, YubiKey/FIDO2, Cisco Secure Client, endpoint platforms) — tools and skills named, no employer named, per his standing rule for these pages.
