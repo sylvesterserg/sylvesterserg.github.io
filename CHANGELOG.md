@@ -6,6 +6,7 @@
 - Removed the "05 Work with Sylvect" section at Sylvester's direction (Dec 21, 2026) — the Sylvect pitch now lives only in the Start here link rows; Contact renumbered 06 → 05. Also dropped "My company." from the Sylvect link-row description.
 - Repetition pass (Dec 21, 2026): merged the two sylvect.biz Start here rows into one (assessment now named inside it), rewrote the Substack row line (it duplicated About's "real commands, real screenshots, failures included" line), and trimmed the Start here social row to Instagram + Benable — Threads and GitHub already live in Contact.
 - SLY Command Center project card rewritten (Dec 21, 2026): no longer describes the old hub as the live portfolio/toolkit/funnel — it now says the site is retired to hosting the free guide, the portfolio lives on this page, and the toolkit moved to the Benable homelab stack list.
+- Sylvect Lead Intake card corrected (Dec 21, 2026, Sylvester's approval of the exact wording): it no longer claims the Zoho CRM lead/triage task/phone ping as live — the Dec 20 end-to-end test proved submissions land in email only; the card now states the CRM handoff is being rewired and retested before it's claimed as live.
 
 ## 2026-12-06
 
