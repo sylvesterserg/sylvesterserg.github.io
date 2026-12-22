@@ -92,6 +92,16 @@ table.results td:last-child{color:var(--green);text-align:right;white-space:nowr
 .pm .status{font-size:11.5px;color:var(--violet);margin-top:10px}
 .pm .status.fixed{color:var(--green)}
 .contact li{list-style:none;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
+.links{display:flex;flex-direction:column;gap:10px;margin-top:26px}
+.linkrow{display:flex;justify-content:space-between;align-items:center;gap:14px;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:14px 18px;color:var(--text)}
+.linkrow:hover{border-color:var(--gold);text-decoration:none}
+.linkrow b{font-weight:600}
+.linkrow small{display:block;color:var(--muted);font-size:12.5px;font-weight:400}
+.linkrow .arr{color:var(--gold);white-space:nowrap}
+.linkrow.primary{border-color:#6b5a1e}
+.socialrow{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:13px}
+.socialrow a{color:var(--muted)}
+.socialrow a:hover{color:var(--gold);text-decoration:none}
 .contact li span{color:var(--faint);display:inline-block;min-width:130px}
 footer{margin-top:60px;color:var(--faint);font-size:12.5px;text-align:center}
 </style>
@@ -113,7 +123,27 @@ footer{margin-top:60px;color:var(--faint);font-size:12.5px;text-align:center}
     </div>
   </div>
 
+  <section id="links" style="margin-top:34px">
+    <h2><span class="num">00</span> Start here</h2>
+    <p class="sub">Everything in one place — no link farm, just the doors that matter.</p>
+    <div class="links">
+      <a class="linkrow primary" href="https://sylvesterserg.github.io/sly-command-center/guide/"><span><b>Free Guide: Build Your First Production-Style Homelab</b><small>The $0 SlyBuilds starter guide — Proxmox, Linux, and a lab that teaches you real infrastructure.</small></span><span class="arr">→</span></a>
+      <a class="linkrow" href="https://slybuilds.substack.com/subscribe"><span><b>SlyBuilds on Substack — Subscribe</b><small>Follow-along build logs with real commands, real screenshots, and the failures included.</small></span><span class="arr">→</span></a>
+      <a class="linkrow" href="https://benable.com/CtlaltSly/my-linux-devops-homelab-stack-proxmox-docker-tailscale"><span><b>My Homelab Stack — Everything I Run</b><small>Proxmox, Docker, Tailscale, UniFi and every self-hosted service in the lab, with notes on what each one does.</small></span><span class="arr">→</span></a>
+      <a class="linkrow" href="https://benable.com/CtlaltSly/books-for-mindset-business-it-my-favorite-recs"><span><b>Books for Mindset, Business &amp; IT</b><small>The 15 books I recommend — mindset, building a business, and leveling up in IT.</small></span><span class="arr">→</span></a>
+      <a class="linkrow" href="https://sylvect.biz/"><span><b>Sylvect IT Services — Managed IT (NJ + NYC)</b><small>My company. Infrastructure, managed IT, and cybersecurity for small businesses of 10–75 staff.</small></span><span class="arr">→</span></a>
+      <a class="linkrow" href="https://sylvect.biz/"><span><b>Work With Sylvect — $499 Infrastructure Health Assessment</b><small>Start with the assessment: a documented review of your infrastructure, with findings you keep either way.</small></span><span class="arr">→</span></a>
+    </div>
+    <div class="socialrow">
+      <a href="https://www.threads.net/@sergeant_sly">Threads — @sergeant_sly</a>
+      <a href="https://www.instagram.com/sergeant_sly">Instagram — @sergeant_sly</a>
+      <a href="https://github.com/sylvesterserg">GitHub — sylvesterserg</a>
+      <a href="https://benable.com/CtlaltSly">Benable — @CtlaltSly</a>
+    </div>
+  </section>
+
   <nav class="toc">
+    <a href="#links"><b>00</b> Start here</a>
     <a href="#about"><b>01</b> About</a>
     <a href="#skills"><b>02</b> Skills</a>
     <a href="#projects"><b>03</b> Projects</a>
