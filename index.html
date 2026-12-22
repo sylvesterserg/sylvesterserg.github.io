@@ -232,7 +232,7 @@ footer{margin-top:60px;color:var(--faint);font-size:12.5px;text-align:center}
       </article>
       <article class="card" data-id="lead-intake">
         <h3><a href="https://sylvect.biz">Sylvect Lead Intake ↗</a></h3>
-        <p>The pipeline behind sylvect.biz's contact forms. A Cloudflare Worker receives each inquiry; an n8n workflow validates it, redacts secrets, and dedupes it, then creates the Zoho CRM lead, a next-business-day triage task, and a phone ping. A paired error-relay workflow makes sure a failed handoff never dies silently.</p>
+        <p>The intake path behind sylvect.biz's contact forms. A Cloudflare Worker receives each inquiry and sends the email confirmation via Resend. A Dec 20 end-to-end test proved submissions were not reaching Zoho CRM, so the CRM handoff is being rewired and retested before it's claimed as live.</p>
         <p class="tags">n8n · cloudflare-workers · zoho-crm · webhooks</p>
       </article>
       <article class="card" data-id="content-pipeline">
